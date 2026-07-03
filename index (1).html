@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chris Mosher — Account management and NRR leader in the cybersecurity/MSP channel: renewals, expansion, forecasting discipline, and post-sale team leadership.">
+<meta property="og:title" content="Chris Mosher | Account Management &amp; NRR Leader">
+<meta property="og:description" content="An account-management leadership microsite covering post-sale operating cadence, renewals and expansion strategy, coaching, forecasting rigor, and 30/60/90 execution.">
+<meta property="og:type" content="website">
+<title>Chris Mosher | Account Management &amp; NRR Leader</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#080a0d;--bg2:#0f1117;--bg3:#161a22;--bg4:#1e2330;
+--accent:#00c8f0;--accent-dim:rgba(0,200,240,0.12);
+--green:#00e5a0;--amber:#ffb84d;--red:#ff4d6a;--purple:#a78bfa;--teal:#2dd4bf;
+--text:#eef0f4;--text2:#8892a4;--text3:#4a5568;
+--border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;overflow-x:hidden}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:56px;background:rgba(8,10,13,0.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 2rem;gap:1rem}
+.nav-brand{font-family:'Space Grotesk',sans-serif;font-size:0.95rem;font-weight:700;color:var(--text);white-space:nowrap}
+.nav-brand span{color:var(--accent)}
+.nav-links{display:flex;gap:0.05rem;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav-links::-webkit-scrollbar{display:none}
+.nl{background:none;border:none;color:var(--text3);font-size:0.65rem;font-family:'Inter',sans-serif;padding:0.28rem 0.52rem;border-radius:4px;cursor:pointer;transition:all 0.2s;letter-spacing:0.05em;text-transform:uppercase;font-weight:500;white-space:nowrap;text-decoration:none;display:inline-block}
+.nl:hover,.nl.active{color:var(--accent);background:var(--accent-dim)}
+.nl:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.65s ease,transform 0.65s ease}
+.js .reveal.in{opacity:1;transform:translateY(0)}
+.js .reveal-left{opacity:0;transform:translateX(-28px);transition:opacity 0.65s ease,transform 0.65s ease}
+.js .reveal-left.in{opacity:1;transform:translateX(0)}
+.js .reveal-right{opacity:0;transform:translateX(28px);transition:opacity 0.65s ease,transform 0.65s ease}
+.js .reveal-right.in{opacity:1;transform:translateX(0)}
+.delay-1{transition-delay:0.1s}.delay-2{transition-delay:0.2s}.delay-3{transition-delay:0.3s}.delay-4{transition-delay:0.4s}.delay-5{transition-delay:0.5s}
+
+.sec{padding:5.5rem 2.5rem;max-width:1100px;margin:0 auto}
+.divider{height:1px;background:var(--border)}
+.bg-alt{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+
+.ey{font-size:0.67rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem;display:flex;align-items:center;gap:0.55rem}
+.ey::before{content:'';width:22px;height:1px;background:var(--accent);flex-shrink:0}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.5rem,5vw,3.9rem);font-weight:700;line-height:1.05;letter-spacing:-0.03em}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;letter-spacing:-0.025em;line-height:1.1;margin-bottom:0.55rem}
+h3{font-family:'Space Grotesk',sans-serif;font-size:1rem;font-weight:600;letter-spacing:-0.01em}
+.sec-sub{color:var(--text2);font-size:0.88rem;line-height:1.75;margin-bottom:2.75rem;max-width:640px}
+
+/* HERO */
+.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:3.5rem;align-items:center;width:100%}
+.hero-sub{font-size:0.95rem;color:var(--text2);line-height:1.8;margin:1.4rem 0 0.7rem;max-width:490px}
+.hero-note{font-size:0.76rem;color:var(--text3);line-height:1.6;margin-bottom:1.75rem;max-width:490px;border-left:2px solid var(--border2);padding-left:0.72rem}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0.7rem;margin-bottom:1.85rem}
+.stat{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:1rem;text-align:center;transition:border-color 0.2s}
+.stat:hover{border-color:rgba(0,200,240,0.3)}
+.stat-n{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;font-weight:700;color:var(--accent);line-height:1}
+.stat-l{font-size:0.61rem;color:var(--text3);margin-top:0.28rem;text-transform:uppercase;letter-spacing:0.08em}
+.contact-pills{display:flex;flex-wrap:wrap;gap:0.5rem}
+.pill{display:flex;align-items:center;gap:0.38rem;background:var(--bg3);border:1px solid var(--border2);border-radius:6px;padding:0.38rem 0.8rem;font-size:0.72rem;color:var(--text2);text-decoration:none;transition:all 0.2s}
+.pill:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-dim)}
+.pill:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-card{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:1.75rem;position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),rgba(0,200,240,0))}
+.card-lbl{font-size:0.6rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text3);margin-bottom:0.9rem;font-weight:600}
+.tl-item{display:flex;gap:0.9rem;padding:0.7rem 0;border-bottom:1px solid var(--border)}
+.tl-item:last-child{border-bottom:none;padding-bottom:0}
+.tl-yr{font-size:0.62rem;color:var(--accent);font-weight:700;min-width:42px;padding-top:2px;line-height:1.4}
+.tl-yr small{display:block;color:var(--text3);font-size:0.57rem;font-weight:400}
+.tl-body strong{display:block;font-size:0.79rem;font-weight:600;color:var(--text);margin-bottom:0.18rem}
+.tl-body span{font-size:0.73rem;color:var(--text2);line-height:1.55}
+.cert-row{display:grid;grid-template-columns:1fr 1fr;gap:0.38rem;margin-top:0.9rem}
+.cert{background:var(--bg3);border:1px solid var(--border);border-radius:5px;padding:0.4rem 0.62rem;font-size:0.68rem;color:var(--text2);display:flex;align-items:center;gap:0.38rem}
+.cert::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--green);flex-shrink:0}
+
+/* PIPELINE */
+.pipe-stages{display:grid;grid-template-columns:repeat(6,1fr);gap:0;position:relative;margin:2.75rem 0 1.75rem}
+.pipe-stages::before{content:'';position:absolute;top:26px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,var(--accent),var(--green));z-index:0;opacity:0.35}
+.pipe-step{text-align:center;position:relative;z-index:1}
+.pipe-btn{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;padding:0;width:100%}
+.pipe-btn:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.pipe-icon{width:52px;height:52px;border-radius:50%;background:var(--bg3);border:2px solid var(--border2);display:flex;align-items:center;justify-content:center;margin:0 auto 0.6rem;font-size:1.1rem;transition:all 0.25s}
+.pipe-step.active .pipe-icon,.pipe-btn:hover .pipe-icon{border-color:var(--accent);background:var(--accent-dim);transform:scale(1.08)}
+.pipe-num{font-size:0.58rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.16rem}
+.pipe-label{font-size:0.7rem;font-weight:500;color:var(--text)}
+.pipe-detail{background:var(--bg3);border:1px solid var(--border);border-radius:13px;padding:1.85rem;display:none;animation:fadeIn 0.3s ease}
+.pipe-detail.show{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.pipe-detail h3{color:var(--accent);font-size:0.97rem;margin-bottom:0.65rem}
+.pipe-detail p{font-size:0.83rem;color:var(--text2);line-height:1.75;margin-bottom:0.9rem}
+.pipe-tactics{display:grid;grid-template-columns:repeat(2,1fr);gap:0.38rem}
+.pt{background:var(--bg4);border-radius:5px;padding:0.36rem 0.62rem;font-size:0.73rem;color:var(--text2);display:flex;align-items:center;gap:0.38rem}
+.pt::before{content:'→';color:var(--accent);font-size:0.62rem}
+
+/* PERSONAS */
+.persona-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.pc{background:var(--bg2);border:1px solid var(--border);border-radius:13px;overflow:hidden;transition:all 0.25s}
+.pc:hover{border-color:rgba(0,200,240,0.3);transform:translateY(-2px)}
+.pc.open{border-color:var(--accent)}
+.pc-btn{background:none;border:none;cursor:pointer;padding:1.2rem;display:flex;align-items:flex-start;gap:0.8rem;width:100%;text-align:left}
+.pc-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.pc-icon{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.ic1{background:rgba(0,200,240,0.12)}.ic2{background:rgba(0,229,160,0.12)}.ic3{background:rgba(255,184,77,0.12)}
+.pc-title{font-family:'Space Grotesk',sans-serif;font-size:0.87rem;font-weight:600;margin-bottom:0.1rem;color:var(--text)}
+.pc-sub{font-size:0.68rem;color:var(--text3)}
+.pc-tog{margin-left:auto;color:var(--text3);font-size:1rem;transition:transform 0.2s;flex-shrink:0}
+.pc.open .pc-tog{transform:rotate(45deg);color:var(--accent)}
+.pc-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.pc.open .pc-body{max-height:700px}
+.pc-content{padding:0 1.2rem 1.2rem;border-top:1px solid var(--border)}
+.pain{display:flex;gap:0.55rem;padding:0.45rem 0;border-bottom:1px solid var(--border)}
+.pain:last-of-type{border-bottom:none}
+.pain-l{font-size:0.6rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--red);min-width:48px;padding-top:2px;flex-shrink:0}
+.pain-t{font-size:0.77rem;color:var(--text2);line-height:1.55}
+.hook-box{background:var(--bg3);border-left:2px solid var(--accent);border-radius:0 6px 6px 0;padding:0.72rem 0.88rem;margin-top:0.85rem}
+.hook-box strong{display:block;font-size:0.6rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.35rem}
+.hook-box p{font-size:0.77rem;color:var(--text2);line-height:1.65}
+
+/* EVENTS */
+.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.25rem}
+.ev-card{background:var(--bg3);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.25s}
+.ev-card:hover{border-color:rgba(0,200,240,0.3);transform:translateY(-2px)}
+.ev-card.open{border-color:var(--accent)}
+.ev-btn{background:none;border:none;cursor:pointer;padding:1.05rem 1.15rem;width:100%;text-align:left}
+.ev-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ev-emoji{font-size:1.4rem;margin-bottom:0.5rem}
+.ev-name{font-family:'Space Grotesk',sans-serif;font-size:0.86rem;font-weight:600;margin-bottom:0.2rem;color:var(--text)}
+.ev-tag{font-size:0.59rem;padding:0.14rem 0.45rem;border-radius:20px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;display:inline-block}
+.et-cyber{background:rgba(0,200,240,0.12);color:var(--accent)}
+.et-field{background:rgba(0,229,160,0.12);color:var(--green)}
+.et-exec{background:rgba(167,139,250,0.12);color:var(--purple)}
+.et-digital{background:rgba(255,184,77,0.12);color:var(--amber)}
+.et-regional{background:rgba(45,212,191,0.12);color:var(--teal)}
+.ev-body{max-height:0;overflow:hidden;transition:max-height 0.4s ease}
+.ev-card.open .ev-body{max-height:500px}
+.ev-content{padding:0 1.15rem 1.15rem;border-top:1px solid var(--border)}
+.ev-row{display:flex;gap:0.52rem;padding:0.4rem 0;border-bottom:1px solid var(--border);font-size:0.75rem}
+.ev-row:last-child{border-bottom:none}
+.ev-key{color:var(--text3);min-width:72px;flex-shrink:0;font-size:0.64rem;text-transform:uppercase;letter-spacing:0.05em;padding-top:1px}
+.ev-val{color:var(--text2);line-height:1.5}
+.ev-link{display:inline-flex;align-items:center;gap:0.28rem;margin-top:0.55rem;font-size:0.68rem;color:var(--accent);text-decoration:none;border:1px solid rgba(0,200,240,0.25);border-radius:4px;padding:0.18rem 0.48rem;transition:all 0.2s}
+.ev-link:hover{background:var(--accent-dim)}
+.ev-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* CAMPAIGN */
+.campaign-note{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:0.85rem 1.1rem;margin-bottom:1.5rem;font-size:0.78rem;color:var(--text2);line-height:1.65}
+.campaign-note strong{color:var(--text)}
+.vert-hooks{display:grid;grid-template-columns:repeat(4,1fr);gap:0.45rem;margin-top:0.75rem}
+.vhook{background:var(--bg4);border-radius:5px;padding:0.4rem 0.6rem;font-size:0.7rem;color:var(--text2);line-height:1.45}
+.vhook strong{display:block;font-size:0.62rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.18rem}
+.ct-track{display:flex;gap:0;overflow-x:auto;padding-bottom:0.5rem;scrollbar-width:none}
+.ct-track::-webkit-scrollbar{display:none}
+.ct-step-wrap{display:flex;align-items:flex-start;flex-shrink:0}
+.ct-btn{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;padding:0 0.22rem;width:85px}
+.ct-btn:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.ct-dot{width:32px;height:32px;border-radius:50%;background:var(--bg3);border:2px solid var(--border2);display:flex;align-items:center;justify-content:center;margin:0 auto 0.42rem;font-size:0.66rem;font-weight:700;color:var(--text3);transition:all 0.2s;font-family:'Space Grotesk',sans-serif}
+.ct-step.active .ct-dot,.ct-btn:hover .ct-dot{border-color:var(--accent);background:var(--accent-dim);color:var(--accent)}
+.ct-lbl{font-size:0.6rem;color:var(--text3);line-height:1.3;text-align:center}
+.ct-step.active .ct-lbl{color:var(--accent)}
+.ct-connector{flex:1;height:2px;background:var(--border2);margin-top:16px;min-width:10px}
+.ct-panel{display:none;animation:fadeIn 0.3s ease}
+.ct-panel.show{display:block}
+.ct-card{background:var(--bg2);border:1px solid var(--border);border-radius:13px;padding:1.75rem;margin-top:1.4rem}
+.ct-meta{display:flex;gap:0.8rem;margin-bottom:1rem;flex-wrap:wrap;align-items:center}
+.ct-badge{font-size:0.62rem;padding:0.16rem 0.52rem;border-radius:4px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em}
+.cb-email{background:rgba(0,200,240,0.12);color:var(--accent)}
+.cb-call{background:rgba(0,229,160,0.12);color:var(--green)}
+.cb-li{background:rgba(167,139,250,0.12);color:var(--purple)}
+.ct-day{font-size:0.68rem;color:var(--text3)}
+.ct-goal{font-size:0.77rem;color:var(--text2);margin-bottom:1rem;line-height:1.6;background:var(--bg3);border-radius:6px;padding:0.62rem 0.82rem}
+.ct-subject{font-size:0.83rem;font-weight:600;color:var(--text);margin-bottom:0.68rem;padding-bottom:0.68rem;border-bottom:1px solid var(--border)}
+.ct-body{font-size:0.8rem;color:var(--text2);line-height:1.9;white-space:pre-wrap}
+
+/* VERTICALS */
+.vert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.05rem}
+.vc{background:var(--bg2);border:1px solid var(--border);border-radius:13px;overflow:hidden;transition:all 0.22s}
+.vc:hover{border-color:rgba(0,200,240,0.25);transform:translateY(-2px)}
+.vc.open{border-color:var(--accent)}
+.vc-btn{background:none;border:none;cursor:pointer;padding:1.15rem 1.2rem;display:flex;align-items:center;gap:0.75rem;width:100%;text-align:left}
+.vc-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.vc-icon{width:38px;height:38px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;background:var(--bg3)}
+.vc-name{font-family:'Space Grotesk',sans-serif;font-size:0.87rem;font-weight:600;color:var(--text)}
+.vc-sub{font-size:0.67rem;color:var(--text3);margin-top:0.1rem}
+.vc-tog{margin-left:auto;color:var(--text3);font-size:1rem;transition:transform 0.2s;flex-shrink:0}
+.vc.open .vc-tog{transform:rotate(45deg);color:var(--accent)}
+.vc-body{max-height:0;overflow:hidden;transition:max-height 0.35s ease}
+.vc.open .vc-body{max-height:400px}
+.vc-content{padding:0 1.2rem 1.2rem;border-top:1px solid var(--border)}
+.vc-row{display:flex;gap:0.55rem;padding:0.4rem 0;border-bottom:1px solid var(--border);font-size:0.76rem}
+.vc-row:last-child{border-bottom:none}
+.vc-key{color:var(--text3);min-width:80px;flex-shrink:0;font-size:0.63rem;text-transform:uppercase;letter-spacing:0.05em;padding-top:1px}
+.vc-val{color:var(--text2);line-height:1.5}
+
+/* REGIONAL EXPANSION */
+.region-intro{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:1.25rem 1.5rem;margin-bottom:2.5rem;font-size:0.84rem;color:var(--text2);line-height:1.7}
+.region-intro strong{color:var(--accent)}
+.expand-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0.75rem;margin-bottom:3rem;position:relative}
+.expand-steps::before{content:'';position:absolute;top:22px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,var(--accent),var(--green));opacity:0.3;z-index:0}
+.es{text-align:center;position:relative;z-index:1}
+.es-dot{width:44px;height:44px;border-radius:50%;background:var(--bg3);border:2px solid var(--border2);display:flex;align-items:center;justify-content:center;margin:0 auto 0.6rem;font-size:0.75rem;font-weight:700;color:var(--accent);font-family:'Space Grotesk',sans-serif;transition:border-color 0.2s}
+.es:hover .es-dot{border-color:var(--accent);background:var(--accent-dim)}
+.es-label{font-family:'Space Grotesk',sans-serif;font-size:0.78rem;font-weight:600;color:var(--text);margin-bottom:0.3rem}
+.es-desc{font-size:0.68rem;color:var(--text3);line-height:1.45;padding:0 0.25rem}
+.region-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.rc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all 0.22s;cursor:pointer}
+.rc:hover{border-color:rgba(0,200,240,0.3);transform:translateY(-2px)}
+.rc.open{border-color:var(--accent)}
+.rc-btn{background:none;border:none;cursor:pointer;padding:1.1rem 1.2rem;width:100%;text-align:left}
+.rc-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.rc-flag{font-size:1.2rem;margin-bottom:0.45rem}
+.rc-name{font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:600;color:var(--text);margin-bottom:0.18rem}
+.rc-type{font-size:0.65rem;color:var(--text3)}
+.rc-body{max-height:0;overflow:hidden;transition:max-height 0.35s ease}
+.rc.open .rc-body{max-height:400px}
+.rc-content{padding:0 1.2rem 1.2rem;border-top:1px solid var(--border)}
+.rc-row{display:flex;gap:0.52rem;padding:0.38rem 0;border-bottom:1px solid var(--border);font-size:0.74rem}
+.rc-row:last-child{border-bottom:none}
+.rc-key{color:var(--text3);min-width:56px;flex-shrink:0;font-size:0.62rem;text-transform:uppercase;letter-spacing:0.05em;padding-top:1px}
+.rc-val{color:var(--text2);line-height:1.5}
+.adapt-box{background:var(--bg3);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:1.1rem 1.25rem;margin-top:2.5rem}
+.adapt-box p{font-size:0.84rem;color:var(--text2);line-height:1.75}
+.adapt-box strong{color:var(--text)}
+
+/* PROSPECTS */
+.pr-intro{font-size:0.78rem;color:var(--text3);margin-bottom:1.6rem;background:var(--bg3);border:1px solid var(--border);border-radius:7px;padding:0.8rem 1rem;line-height:1.6}
+.pr-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0.82rem}
+.pr{background:var(--bg2);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:all 0.2s}
+.pr:hover{border-color:var(--border2)}
+.pr.open{border-color:var(--accent)}
+.pr-btn{background:none;border:none;cursor:pointer;padding:0.85rem 1rem;display:flex;align-items:center;gap:0.62rem;width:100%;text-align:left}
+.pr-btn:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.pr-logo{width:33px;height:33px;border-radius:6px;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:0.6rem;font-weight:700;color:var(--accent);font-family:'Space Grotesk',sans-serif;flex-shrink:0}
+.pr-name{font-size:0.8rem;font-weight:600;line-height:1.2;color:var(--text)}
+.pr-vert{font-size:0.65rem;color:var(--text3)}
+.pr-dot{margin-left:auto;width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.d-hi{background:var(--green)}.d-md{background:var(--amber)}
+.pr-body{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.pr.open .pr-body{max-height:340px}
+.pr-detail{padding:0 1rem 1rem;border-top:1px solid var(--border)}
+.dr{display:flex;justify-content:space-between;padding:0.34rem 0;border-bottom:1px solid var(--border);font-size:0.73rem}
+.dr:last-child{border-bottom:none}
+.dk{color:var(--text3)}
+.dv{color:var(--text);text-align:right;max-width:190px}
+
+/* 30/60/90 */
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.05rem}
+.pl{background:var(--bg2);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.pl-head{padding:1rem 1.25rem;border-bottom:1px solid var(--border)}
+.pl-period{font-family:'Space Grotesk',sans-serif;font-size:0.88rem;font-weight:700}
+.p30c{color:var(--accent)}.p60c{color:var(--green)}.p90c{color:var(--amber)}
+.pl-focus{font-size:0.66rem;color:var(--text3);margin-top:0.15rem}
+.pl-items{padding:1rem 1.25rem;display:flex;flex-direction:column;gap:0.5rem}
+.pli{display:flex;gap:0.5rem;font-size:0.76rem;color:var(--text2);line-height:1.55}
+.pli::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--border2);flex-shrink:0;margin-top:7px}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.05rem}
+.wc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:1.4rem}
+.wc-icon{font-size:1.3rem;margin-bottom:0.78rem}
+.wc-title{font-family:'Space Grotesk',sans-serif;font-size:0.9rem;font-weight:600;margin-bottom:0.45rem}
+.wc-text{font-size:0.78rem;color:var(--text2);line-height:1.7}
+.badges{display:flex;flex-wrap:wrap;gap:0.26rem;margin-top:0.55rem}
+.bdg{font-size:0.62rem;padding:0.15rem 0.46rem;border-radius:3px;background:var(--bg3);border:1px solid var(--border2);color:var(--text2)}
+.expo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.82rem;margin-top:1.4rem}
+.expc{background:var(--bg2);border:1px solid var(--border);border-radius:9px;padding:0.88rem 1rem;display:flex;align-items:center;justify-content:space-between;transition:border-color 0.2s}
+.expc:hover{border-color:rgba(0,200,240,0.3)}
+.exp-name{font-weight:600;font-size:0.78rem;color:var(--text)}
+.exp-date{font-size:0.64rem;color:var(--text3);margin-top:0.1rem}
+.exp-link{font-size:0.62rem;color:var(--accent);text-decoration:none;border:1px solid rgba(0,200,240,0.22);border-radius:3px;padding:0.16rem 0.44rem;transition:all 0.2s;white-space:nowrap}
+.exp-link:hover{background:var(--accent-dim)}
+.exp-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:0 1rem}
+  .hero-grid,.persona-grid,.event-grid,.vert-grid,.region-grid,.pr-grid,.plan-grid,.why-grid,.expo-grid{grid-template-columns:1fr!important}
+  .pipe-stages,.expand-steps{grid-template-columns:repeat(3,1fr);gap:0.75rem}
+  .pipe-stages::before,.expand-steps::before{display:none}
+  .sec{padding:4rem 1.25rem}
+  h1{font-size:2.4rem}
+  .vert-hooks{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .stats-row{grid-template-columns:1fr 1fr}
+  .pipe-stages,.expand-steps{grid-template-columns:repeat(2,1fr)}
+  .contact-pills{flex-direction:column}
+  .pill{justify-content:center}
+  .cert-row{grid-template-columns:1fr}
+  .vert-hooks{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Site navigation">
+  <div class="nav-brand">Chris Mosher<span>.</span></div>
+  <div class="nav-links">
+    <a href="#hero" class="nl">Home</a>
+    <a href="#pipeline" class="nl">Process</a>
+    <a href="#personas" class="nl">Personas</a>
+    <a href="#events" class="nl">Events</a>
+    <a href="#campaign" class="nl">Campaign</a>
+    <a href="#verticals" class="nl">Verticals</a>
+    <a href="#regional" class="nl">Regional</a>
+    <a href="#prospects" class="nl">Prospects</a>
+    <a href="#plan" class="nl">30/60/90</a>
+    <a href="#why" class="nl">Why Me</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div id="hero" style="padding-top:56px">
+<div class="sec" style="min-height:calc(100vh - 56px);display:flex;align-items:center;padding-top:3rem;padding-bottom:3rem">
+  <div class="hero-grid">
+    <div>
+      <div class="ey reveal">Account Management &amp; Sales Leader · Renewals &amp; NRR · Cybersecurity/MSP</div>
+      <h1 class="reveal delay-1">Building revenue<br>that <em>compounds.</em></h1>
+      <p class="hero-sub reveal delay-2">Leading quota-carrying account management teams in the cybersecurity/MSP channel — driving net revenue retention through renewals, expansion, and a disciplined post-sale operating cadence, with a playbook for growth across the Intermountain West.</p>
+      <p class="hero-note reveal delay-2">This site is not a replacement for my resume. It is a practical view of how I think about territory strategy, pipeline creation, buyer conversations, vertical-specific selling, and first-90-day execution.</p>
+      <div class="stats-row reveal delay-3">
+        <div class="stat"><div class="stat-n">7</div><div class="stat-l">Quota-Carrying AMs Led</div></div>
+        <div class="stat"><div class="stat-n">~800</div><div class="stat-l">Customer Installed Base</div></div>
+        <div class="stat"><div class="stat-n">$1.7M</div><div class="stat-l">ARR Personal Book</div></div>
+      </div>
+      <div class="contact-pills reveal delay-4">
+        <a href="tel:8018219290" class="pill">📞 801-821-9290</a>
+        <a href="mailto:mosher.christopher@gmail.com" class="pill">✉️ mosher.christopher@gmail.com</a>
+        <a href="https://www.linkedin.com/in/chrismosher-it/" target="_blank" rel="noopener noreferrer" class="pill">💼 LinkedIn</a>
+        <a href="Christopher_Mosher_Resume.pdf" class="pill" aria-label="Download resume">📄 Resume</a>
+      </div>
+    </div>
+    <div class="reveal-right delay-2">
+      <div class="hero-card">
+        <div class="card-lbl">Career Arc</div>
+        <div class="tl-item">
+          <div class="tl-yr">2019<small>Sep</small></div>
+          <div class="tl-body"><strong>Clearlink</strong><span>Full-time sales while earning IT certifications at night — committed to a technology career transition before leaving the field.</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-yr">2022<small>May</small></div>
+          <div class="tl-body"><strong>Wasatch IT — Help Desk → VP</strong><span>Joined the week certifications completed. Advanced through five roles in under three years. Helped grow recurring revenue from ~$425K to ~$600K in the period leading up to acquisition.</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-yr">2025<small>Acq.</small></div>
+          <div class="tl-body"><strong>Cyber Advisors — Sales Director</strong><span>Retained post-acquisition. Built and operationalized the Microsoft 365 NCE renewal motion from scratch. Owned SLC market growth across renewals, licensing, account strategy, escalations, and cross-functional sales execution.</span></div>
+        </div>
+        <div class="cert-row">
+          <div class="cert">CompTIA Security+</div>
+          <div class="cert">ITIL v4</div>
+          <div class="cert">Azure Fundamentals</div>
+          <div class="cert">Azure AI Fundamentals</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- PIPELINE -->
+<!-- NRR / ACCOUNT MANAGEMENT -->
+<div id="nrr">
+<div class="sec">
+  <div class="reveal"><div class="ey">Post-Sale Operating System</div><h2>How I drive NRR through account management</h2><p class="sec-sub">New logos start revenue. Retention and expansion compound it. This is the operating system I run with my account management team today.</p></div>
+  <div class="why-grid">
+    <div class="wc reveal delay-1"><div class="wc-icon" aria-hidden="true">🔁</div><div class="wc-title">Weekly operating cadence</div><div class="wc-text">Standing renewal reviews, pipeline inspection, and deal strategy sessions with every AM. Renewals are worked months out, never discovered late — nothing in the book renews by surprise.</div></div>
+    <div class="wc reveal delay-2"><div class="wc-icon" aria-hidden="true">🎧</div><div class="wc-title">Coaching from the tape</div><div class="wc-text">I review my own calls and my team's conversations weekly to find coaching moments and deal risk — the discipline conversation-intelligence tools like Gong exist to scale, practiced manually for years and now being formalized through Gong Academy.</div></div>
+    <div class="wc reveal delay-3"><div class="wc-icon" aria-hidden="true">📈</div><div class="wc-title">Expansion by conversion</div><div class="wc-text">Legacy agreements are expansion opportunities in disguise. I coach AMs to map customer compliance and security needs to modern managed security scope — SIEM/MDR, email security, MFA, compliance management — and convert.</div></div>
+    <div class="wc reveal delay-1"><div class="wc-icon" aria-hidden="true">🚨</div><div class="wc-title">Churn-risk escalation</div><div class="wc-text">I serve as the executive escalation point for at-risk accounts — keeping customers at the table through billing disputes, project overruns, and active security incidents. An uncomfortable truth beats a comfortable surprise.</div></div>
+    <div class="wc reveal delay-2"><div class="wc-icon" aria-hidden="true">🎯</div><div class="wc-title">Forecast rigor</div><div class="wc-text">Stage discipline, honest close dates, and weekly roll-ups leadership can actually trust. Forecast accuracy is a culture, not a spreadsheet — it starts with AMs who are never punished for telling the truth early.</div></div>
+    <div class="wc reveal delay-3"><div class="wc-icon" aria-hidden="true">🤝</div><div class="wc-title">MSP partner fluency</div><div class="wc-text">I have sat on the MSP side of every renewal conversation — I know why partners expand, why they stall, and what quietly drives them to churn. That fluency is the difference between managing accounts and growing them.</div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<div id="pipeline" class="bg-alt">
+<div class="sec">
+  <div class="reveal"><div class="ey">Sales Methodology</div><h2>How I sell</h2><p class="sec-sub">Strong deals follow a disciplined path — from first signal to closed contract to long-term account growth. Click any stage to see how I work it.</p></div>
+  <div class="pipe-stages reveal delay-1" role="tablist" aria-label="Sales process stages">
+    <div class="pipe-step active" role="tab" aria-selected="true"><button class="pipe-btn" onclick="showPipe(0)"><div class="pipe-icon" aria-hidden="true">🔍</div><div class="pipe-num">01</div><div class="pipe-label">Prospect</div></button></div>
+    <div class="pipe-step" role="tab" aria-selected="false"><button class="pipe-btn" onclick="showPipe(1)"><div class="pipe-icon" aria-hidden="true">📞</div><div class="pipe-num">02</div><div class="pipe-label">Connect</div></button></div>
+    <div class="pipe-step" role="tab" aria-selected="false"><button class="pipe-btn" onclick="showPipe(2)"><div class="pipe-icon" aria-hidden="true">🎯</div><div class="pipe-num">03</div><div class="pipe-label">Discover</div></button></div>
+    <div class="pipe-step" role="tab" aria-selected="false"><button class="pipe-btn" onclick="showPipe(3)"><div class="pipe-icon" aria-hidden="true">💡</div><div class="pipe-num">04</div><div class="pipe-label">Position</div></button></div>
+    <div class="pipe-step" role="tab" aria-selected="false"><button class="pipe-btn" onclick="showPipe(4)"><div class="pipe-icon" aria-hidden="true">📋</div><div class="pipe-num">05</div><div class="pipe-label">Propose</div></button></div>
+    <div class="pipe-step" role="tab" aria-selected="false"><button class="pipe-btn" onclick="showPipe(5)"><div class="pipe-icon" aria-hidden="true">🌱</div><div class="pipe-num">06</div><div class="pipe-label">Expand</div></button></div>
+  </div>
+  <div id="pipe-panels" class="reveal delay-2">
+    <div class="pipe-detail show"><h3>Prospect — Build the right list, not the biggest list</h3><p>I work from a defined ICP: company size, vertical, compliance exposure, and technology signals. I map org charts to identify the full decision-maker triangle — CISO or IT Director, CFO, and executive sponsor — before making any contact. Cold outreach without that map is just noise. This approach scales the same way whether I'm in SLC or Denver.</p><div class="pipe-tactics"><div class="pt">ICP definition + org mapping</div><div class="pt">LinkedIn connection sequencing</div><div class="pt">Chamber & board warm intros</div><div class="pt">Event-sourced pipeline building</div></div></div>
+    <div class="pipe-detail"><h3>Connect — Earn the first conversation</h3><p>My first contact is always persona-matched and outcome-focused — never a generic pitch. I lead with a relevant insight, a compliance angle, or a shared connection. I use a multi-channel approach: email, LinkedIn, and phone in a coordinated sequence over 30 days. The goal is a 20-minute discovery call, not a demo. The hook changes by vertical; the discipline stays the same.</p><div class="pipe-tactics"><div class="pt">10-touch multi-channel sequence</div><div class="pt">Vertical-specific cold email</div><div class="pt">Event follow-up personalization</div><div class="pt">LinkedIn voice note outreach</div></div></div>
+    <div class="pipe-detail"><h3>Discover — Ask the questions that reveal the real buying problem</h3><p>Discovery is where deals are won or lost. I spend at least 70% of the first call listening. I map their current stack, understand compliance obligations, ask about past incidents or near-misses, and identify who controls budget versus who influences decisions. A CISO answers differently than a CFO — and a manufacturing COO answers differently than both.</p><div class="pipe-tactics"><div class="pt">Current stack + gap audit questions</div><div class="pt">Compliance exposure mapping</div><div class="pt">Budget cycle & authority mapping</div><div class="pt">Stakeholder pain differentiation</div></div></div>
+    <div class="pipe-detail"><h3>Position — Their pain, our outcome — not our features</h3><p>I reflect back what I heard in discovery, quantify the risk in business terms, and frame the solution as the bridge between where they are and where they need to be. The language shifts by vertical: operational continuity for manufacturing, revenue enablement for SaaS, trust protection for legal. I never lead with product specs.</p><div class="pipe-tactics"><div class="pt">ROI and risk quantification</div><div class="pt">Vertical-specific value framing</div><div class="pt">Competitive differentiation story</div><div class="pt">Customer case study alignment</div></div></div>
+    <div class="pipe-detail"><h3>Propose & Close — Earned, not forced</h3><p>My proposals lead with business outcomes, not line items. I generally present live — a proposal sitting in an inbox rarely moves forward on its own. Every proposal includes a mutual action plan with clear next steps for both sides. I prepare paperwork before I need it. I treat objections as information, use silence strategically, and set clear follow-ups at every stage.</p><div class="pipe-tactics"><div class="pt">Live proposal walk-through only</div><div class="pt">Mutual close action plan</div><div class="pt">Champion enablement materials</div><div class="pt">Objection-as-information method</div></div></div>
+    <div class="pipe-detail"><h3>Expand — The close is the beginning, not the end</h3><p>My best pipeline comes from existing customers. After close, I build a 90-day success check cadence, look for expansion signals — new locations, compliance changes, headcount growth — and mine for referrals when satisfaction is highest. Many customers become case studies and sources of warm introductions into adjacent markets and verticals.</p><div class="pipe-tactics"><div class="pt">90-day success check cadence</div><div class="pt">Referral request at day 60</div><div class="pt">Expansion trigger monitoring</div><div class="pt">Customer-to-case-study motion</div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- PERSONAS -->
+<div id="personas">
+<div class="sec">
+  <div class="reveal"><div class="ey">Buyer Intelligence</div><h2>Who I sell to</h2><p class="sec-sub">I adapt my language, my hooks, and my value story to every person in the room. The fundamentals stay consistent — the framing changes by role.</p></div>
+  <div class="persona-grid">
+    <div class="pc reveal delay-1"><button class="pc-btn" onclick="toggleCard(this.closest('.pc'))" aria-expanded="false"><div class="pc-icon ic1" aria-hidden="true">🛡️</div><div><div class="pc-title">CISO</div><div class="pc-sub">Chief Information Security Officer</div></div><div class="pc-tog" aria-hidden="true">+</div></button><div class="pc-body"><div class="pc-content"><div class="pain"><div class="pain-l">Pain 1</div><div class="pain-t">Board demands security posture visibility but lacks context to interpret reports or act on them</div></div><div class="pain"><div class="pain-l">Pain 2</div><div class="pain-t">Alert fatigue — tools generating noise, not signal. Need real threat detection and 24/7 response</div></div><div class="pain"><div class="pain-l">Pain 3</div><div class="pain-t">Compliance mandates creating audit pressure with limited internal headcount to manage them</div></div><div class="hook-box"><strong>My opening hook</strong><p>"Most CISOs I talk with are navigating the same challenge — tools generating reports the board can't read and alerts the team can't action fast enough. What does your real visibility look like when something fires at 2 AM?"</p></div></div></div></div>
+    <div class="pc reveal delay-2"><button class="pc-btn" onclick="toggleCard(this.closest('.pc'))" aria-expanded="false"><div class="pc-icon ic2" aria-hidden="true">⚙️</div><div><div class="pc-title">CTO / IT Director</div><div class="pc-sub">Technical Decision Maker</div></div><div class="pc-tog" aria-hidden="true">+</div></button><div class="pc-body"><div class="pc-content"><div class="pain"><div class="pain-l">Pain 1</div><div class="pain-t">Stretched managing infrastructure AND security with no additional headcount — too much scope</div></div><div class="pain"><div class="pain-l">Pain 2</div><div class="pain-t">M365 NCE licensing complexity is a real time sink with genuine compliance exposure baked in</div></div><div class="pain"><div class="pain-l">Pain 3</div><div class="pain-t">Gets blamed when endpoints get hit despite having security tools already paid for and deployed</div></div><div class="hook-box"><strong>My opening hook</strong><p>"I spent years inside an MSP managing M365 NCE migrations for hundreds of accounts. The licensing complexity alone costs most IT teams significant time monthly. Are your current commitments optimized for how your environment actually runs today?"</p></div></div></div></div>
+    <div class="pc reveal delay-3"><button class="pc-btn" onclick="toggleCard(this.closest('.pc'))" aria-expanded="false"><div class="pc-icon ic3" aria-hidden="true">💼</div><div><div class="pc-title">CFO / COO</div><div class="pc-sub">Business Outcome Buyer</div></div><div class="pc-tog" aria-hidden="true">+</div></button><div class="pc-body"><div class="pc-content"><div class="pain"><div class="pain-l">Pain 1</div><div class="pain-t">Security spend feels like insurance — hard to quantify in business terms or tie to risk reduction</div></div><div class="pain"><div class="pain-l">Pain 2</div><div class="pain-t">One ransomware event can mean significant downtime and remediation cost — rarely priced in</div></div><div class="pain"><div class="pain-l">Pain 3</div><div class="pain-t">Vendor sprawl — paying for overlapping tools nobody has audited or rationalized in years</div></div><div class="hook-box"><strong>My opening hook</strong><p>"IBM's Cost of a Data Breach research consistently shows breach costs measured in the millions — lost business, detection, escalation, and recovery all stack up. I'm not here to sell fear. I'm here to help quantify what that exposure could actually mean for your organization, and whether what you have covers it."</p></div></div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- EVENTS -->
+<div id="events" class="bg-alt">
+<div class="sec">
+  <div class="reveal"><div class="ey">Pipeline Through Community</div><h2>How I create demand</h2><p class="sec-sub">I build pipeline through community, specificity, and follow-through — not just inbound. I create environments where decision-makers want to show up, across industries and across the region.</p></div>
+  <div class="event-grid">
+    <div class="ev-card reveal delay-1"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🍕</div><div class="ev-name">Cyber &amp; Pizza</div><span class="ev-tag et-cyber">Signature</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">The Pie Pizzeria · 1320 E 200 S, SLC — adaptable across regional markets</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Intimate dinner, 12–16 IT and security leaders. No vendor pitches — real conversation about the local threat landscape</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">Low-pressure, high-value. I position as a connector and community builder, not a vendor</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Convert the strongest conversations into discovery calls within 7 days through specific, referenced follow-up</span></div></div></div></div>
+    <div class="ev-card reveal delay-2"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🏭</div><div class="ev-name">Manufacturing Security Roundtable</div><span class="ev-tag et-field">Vertical</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Northern Utah / Ogden / Davis-Weber corridor</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Breakfast session for operations leaders, IT managers, and CFOs in manufacturing and defense-adjacent businesses</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">Cybersecurity as uptime protection — ransomware resilience, vendor access control, endpoint visibility, business continuity</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Ops and IT leaders self-identify gaps. Natural path to a risk review or assessment within the following weeks</span></div></div></div></div>
+    <div class="ev-card reveal delay-3"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🔒</div><div class="ev-name">SOC 2 Readiness Workshop</div><span class="ev-tag et-regional">Tech Vertical</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Utah County / Silicon Slopes — adaptable for Boise, Denver, Phoenix where buyer density supports it</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Founder and CTO-focused session for SaaS and tech companies working toward SOC 2 certification</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">Security readiness as a revenue enabler — SOC 2 compliance unlocking enterprise sales cycles</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Founders leave with a clear action list. Assessment conversation follows naturally</span></div></div></div></div>
+    <div class="ev-card reveal delay-1"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">⚖️</div><div class="ev-name">Legal Cyber Risk Lunch</div><span class="ev-tag et-exec">Vertical</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Salt Lake City or Park City — small, curated format</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Small lunch for managing partners, firm administrators, and IT leads from SLC-area law firms</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">Client data protection, cyber insurance requirements, document management, and incident response readiness</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Managing partners self-identify exposure. High conversion to discovery conversations due to trust format</span></div></div></div></div>
+    <div class="ev-card reveal delay-2"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">☕</div><div class="ev-name">CFO Cyber Risk Breakfast</div><span class="ev-tag et-exec">Executive</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Rotating format: SLC, Utah County, Boise, Las Vegas, Phoenix, Denver</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">1:1 or small-group executive breakfast. I bring a one-page risk-cost model tailored to their industry</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">Translate security exposure into financial impact — a language CFOs understand and respond to</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">The one-pager starts the conversation. Natural path to a full discovery meeting within 30 days</span></div></div></div></div>
+    <div class="ev-card reveal delay-3"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🏪</div><div class="ev-name">Franchise &amp; Multi-Location Security</div><span class="ev-tag et-cyber">Vertical</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">SLC / Utah County / Las Vegas — wherever franchise operators concentrate</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Session for restaurant groups, retail brands, and distributed operators managing 5+ locations</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">POS security, endpoint standards, identity management, PCI compliance, and multi-site consistency</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">COO and CFO-level attendees surface operational security gaps across their location footprint</span></div></div></div></div>
+    <div class="ev-card reveal delay-1"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🏗️</div><div class="ev-name">Construction &amp; Real Estate Risk Forum</div><span class="ev-tag et-regional">Regional</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">St. George, Salt Lake City, or Phoenix — wherever construction and RE activity is concentrated</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Executive roundtable for owners, CFOs, and operations leaders in construction, real estate, and development</span></div><div class="ev-row"><span class="ev-key">Angle</span><span class="ev-val">Wire fraud, email compromise, project data security, mobile workforce risk, and vendor access control</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">BEC and wire fraud risk resonates immediately with this audience. Direct path to email security assessment</span></div></div></div></div>
+    <div class="ev-card reveal delay-2"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🥾</div><div class="ev-name">Cyber &amp; Hiking</div><span class="ev-tag et-field">Field</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Millcreek Canyon or Bonneville Shoreline Trail, SLC foothills</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Saturday morning, 8–10 attendees, 2–3 hour moderate hike. Casual conversation, no decks, no slides</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">Utah culture is outdoors-first. Meeting on a trail builds trust that a conference room cannot replicate</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Specific, personal follow-up referencing the conversation. Natural path to coffee or a discovery call</span></div></div></div></div>
+    <div class="ev-card reveal delay-3"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🔐</div><div class="ev-name">Tabletop Exercise</div><span class="ev-tag et-exec">Executive Engagement</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Hosted at prospect's boardroom — adaptable across regional markets</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">2-hour simulated breach scenario with their leadership team. No product. No pitch. Just a real exercise</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">Executives experience their own gap in real time. The exercise creates urgency that no cold email ever could</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">The debrief becomes a natural path to formal assessment — urgency is self-generated, not sold</span></div></div></div></div>
+    <div class="ev-card reveal delay-1"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🎓</div><div class="ev-name">HIPAA Lunch &amp; Learn</div><span class="ev-tag et-cyber">Healthcare</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Hosted at prospect's office or a neutral venue — I bring the lunch</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">45-minute educational session on HIPAA audit readiness + Q&amp;A. Targeted at dental, behavioral health, and specialty practices</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">I lead with education, not a pitch. Healthcare buyers trust teachers over vendors</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Q&amp;A surfaces real pain. Natural path to a posture review or assessment conversation</span></div></div></div></div>
+    <div class="ev-card reveal delay-2"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🏔️</div><div class="ev-name">Silicon Slopes Presence</div><span class="ev-tag et-regional">Tech Vertical</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">Silicon Slopes Tech Summit · Annual · SLC / Provo corridor</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Pre-scheduled 1:1s with target accounts plus open networking. I prep a prospect-specific insight for every meeting</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">Utah's SaaS ecosystem concentrates here. SOC 2 and security posture are frequently top-of-mind for growth-stage companies</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Pre-schedule 5+ meetings, use 47G involvement to map the ecosystem and identify the right relationship paths, follow up within 48 hours</span></div><a href="https://www.siliconslopes.com" target="_blank" rel="noopener noreferrer" class="ev-link">Visit Silicon Slopes ↗</a></div></div></div>
+    <div class="ev-card reveal delay-3"><button class="ev-btn" onclick="toggleCard(this.closest('.ev-card'))" aria-expanded="false"><div class="ev-emoji" aria-hidden="true">🤝</div><div class="ev-name">Chamber Roundtables</div><span class="ev-tag et-field">Community</span></button><div class="ev-body"><div class="ev-content"><div class="ev-row"><span class="ev-key">Where</span><span class="ev-val">ChamberWest, Davis Chamber, Ogden-Weber Chamber — all ongoing</span></div><div class="ev-row"><span class="ev-key">Format</span><span class="ev-val">Monthly and quarterly business roundtables. My board seats give me platform opportunities, not just attendance</span></div><div class="ev-row"><span class="ev-key">Why it works</span><span class="ev-val">Community credibility is the highest-trust form of warm introduction available. I'm inside the network, not knocking at the door</span></div><div class="ev-row"><span class="ev-key">Target outcome</span><span class="ev-val">Relationship equity builds over time. When a member needs security help, I aim to be a trusted local resource rather than a cold search result</span></div><a href="https://www.chamberwest.com" target="_blank" rel="noopener noreferrer" class="ev-link">ChamberWest ↗</a></div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CAMPAIGN -->
+<div id="campaign">
+<div class="sec">
+  <div class="reveal"><div class="ey">Outreach Strategy</div><h2>My 10-touch campaign</h2><p class="sec-sub">A representative sequence for how I work a cold midmarket account from first signal to booked discovery. Click each touchpoint to see the actual message.</p></div>
+  <div class="campaign-note reveal delay-1">
+    <strong>This sequence adapts by vertical.</strong> The structure stays consistent — the hook changes based on the buyer's industry, compliance pressure, and business risk.<br><br>
+    <div class="vert-hooks">
+      <div class="vhook"><strong>Healthcare</strong>HIPAA, PHI, audit readiness, endpoint visibility</div>
+      <div class="vhook"><strong>Legal</strong>Client confidentiality, email compromise, cyber insurance</div>
+      <div class="vhook"><strong>Financial</strong>GLBA, PCI, NCUA/SEC pressure, member data</div>
+      <div class="vhook"><strong>SaaS</strong>SOC 2, enterprise buyer requirements, cloud security</div>
+      <div class="vhook"><strong>Manufacturing</strong>Downtime, ransomware, operational continuity, vendor access</div>
+      <div class="vhook"><strong>Construction</strong>Wire fraud, mobile workforce, email security, project data</div>
+      <div class="vhook"><strong>Franchise</strong>POS security, PCI, identity consistency, endpoint standards</div>
+      <div class="vhook"><strong>Professional Svcs</strong>Client data, cyber insurance, business continuity</div>
+    </div>
+  </div>
+  <div class="campaign-timeline reveal delay-2">
+    <div class="ct-track" id="ct-track" role="tablist" aria-label="Campaign touchpoints"></div>
+    <div id="ct-panels"></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- VERTICALS -->
+<div id="verticals" class="bg-alt">
+<div class="sec">
+  <div class="reveal"><div class="ey">Vertical Strategy</div><h2>Verticals I can build</h2><p class="sec-sub">I sell the same fundamentals across industries — risk, uptime, compliance, productivity, and trust — but the language changes by vertical. Click any card to see my entry approach.</p></div>
+  <div class="vert-grid">
+    <div class="vc reveal delay-1"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏭</div><div><div class="vc-name">Manufacturing</div><div class="vc-sub">Operations-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Downtime, ransomware, vendor access control, thin IT teams</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Cyber insurance renewal, ransomware scare, plant expansion, ERP project</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Security as operational continuity — the cost of downtime is calculable and compelling</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">Executive breakfast or operations-focused risk review</span></div></div></div></div>
+    <div class="vc reveal delay-2"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">💻</div><div><div class="vc-name">SaaS / Technology</div><div class="vc-sub">Revenue-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">SOC 2, enterprise customer requirements, identity security, cloud posture</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Enterprise sales cycle, funding round, compliance deadline</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Security as a revenue enabler — SOC 2 compliance unlocking enterprise deals</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">SOC 2 readiness workshop or CTO peer discussion</span></div></div></div></div>
+    <div class="vc reveal delay-3"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">⚖️</div><div><div class="vc-name">Legal</div><div class="vc-sub">Trust-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Client confidentiality, email compromise, cyber insurance, document access controls</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Insurance renewal, client audit, lateral firm growth, merger activity</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Protect client trust and reduce firm liability exposure</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">Managing partner lunch or firm administrator roundtable</span></div></div></div></div>
+    <div class="vc reveal delay-1"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏦</div><div><div class="vc-name">Financial Services</div><div class="vc-sub">Compliance-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Regulatory expectations, customer and member data, fraud risk</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Exam preparation, audit finding, cyber insurance renewal</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Security as governance and trust protection — tied to regulatory standing</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">CFO or CISO executive conversation</span></div></div></div></div>
+    <div class="vc reveal delay-2"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏥</div><div><div class="vc-name">Healthcare</div><div class="vc-sub">Compliance-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">HIPAA, PHI protection, audit readiness, limited IT headcount</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Audit cycle, breach in a peer organization, EHR change, growth</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Reduce compliance and patient-data exposure before it becomes a liability</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">Lunch-and-learn or no-cost posture review offer</span></div></div></div></div>
+    <div class="vc reveal delay-3"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏪</div><div><div class="vc-name">Franchise / Multi-Location</div><div class="vc-sub">Consistency-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">POS security, distributed endpoints, identity consistency, PCI compliance</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">New locations opening, franchise expansion, payment system change</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Standardize security across every location — one policy, consistent enforcement</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">COO or CFO conversation, or multi-site assessment offer</span></div></div></div></div>
+    <div class="vc reveal delay-1"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏗️</div><div><div class="vc-name">Construction / Real Estate</div><div class="vc-sub">Risk-aware buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Wire fraud, mobile workforce security, vendor risk, project data protection</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">BEC attempt or close call, company growth, insurance renewal, new PM platform</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Protect money movement and project continuity — wire fraud is a CFO-level conversation</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">CFO or COO breakfast, or email security assessment offer</span></div></div></div></div>
+    <div class="vc reveal delay-2"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🎓</div><div><div class="vc-name">Education / Nonprofit</div><div class="vc-sub">Resource-constrained buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Student/donor data, ransomware targeting, thin IT budget, grant compliance</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Cyber insurance renewal, ransomware scare in peer institution, board mandate</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">Right-sized security for constrained budgets — protect what matters without overbuilding</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">IT director or CFO conversation; board-level risk brief if executive access available</span></div></div></div></div>
+    <div class="vc reveal delay-3"><button class="vc-btn" onclick="toggleCard(this.closest('.vc'))" aria-expanded="false"><div class="vc-icon" aria-hidden="true">🏛️</div><div><div class="vc-name">Professional Services</div><div class="vc-sub">Reputation-first buyers</div></div><div class="vc-tog" aria-hidden="true">+</div></button><div class="vc-body"><div class="vc-content"><div class="vc-row"><span class="vc-key">Pressure</span><span class="vc-val">Client data, email compromise, cyber insurance cost, business continuity</span></div><div class="vc-row"><span class="vc-key">Trigger</span><span class="vc-val">Client request for security review, insurance renewal, firm growth or merger</span></div><div class="vc-row"><span class="vc-key">Angle</span><span class="vc-val">A breach damages client relationships and firm reputation — security is brand protection</span></div><div class="vc-row"><span class="vc-key">Entry motion</span><span class="vc-val">Principal or managing director lunch; referral-led entry through existing client relationships</span></div></div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- REGIONAL EXPANSION -->
+<div id="regional">
+<div class="sec">
+  <div class="reveal"><div class="ey">Territory Development</div><h2>Regional expansion playbook</h2><p class="sec-sub">SLC is the base. The growth opportunity is regional — Utah County, Davis/Weber, Southern Utah, Idaho, Nevada, Colorado, Arizona, and the broader Intermountain West. Click any region to see the targeted approach.</p></div>
+  <div class="region-intro reveal delay-1">
+    <strong>The operating system stays consistent. The motion adapts to the market.</strong> The mistake is treating every region like SLC and every buyer like healthcare. My approach is to keep the fundamentals consistent — ICP definition, buyer mapping, local access, relevant messaging, disciplined follow-up — while adapting the hook to the region, the vertical, and the available entry points.
+  </div>
+  <div class="expand-steps reveal delay-2">
+    <div class="es"><div class="es-dot">1</div><div class="es-label">Anchor</div><div class="es-desc">SLC relationships, chambers, boards, customer references, and existing network</div></div>
+    <div class="es"><div class="es-dot">2</div><div class="es-label">Segment</div><div class="es-desc">Break the region into submarkets by vertical, buyer density, compliance pressure, and partner access</div></div>
+    <div class="es"><div class="es-dot">3</div><div class="es-label">Localize</div><div class="es-desc">Adapt messaging to the market — Utah County SaaS buyers need a different story than St. George healthcare</div></div>
+    <div class="es"><div class="es-dot">4</div><div class="es-label">Activate</div><div class="es-desc">Mix of events, outbound, partner referrals, customer introductions, and executive roundtables</div></div>
+    <div class="es"><div class="es-dot">5</div><div class="es-label">Systemize</div><div class="es-desc">Document what works, repeat the motions, build repeatable regional pipeline instead of one-off activity</div></div>
+  </div>
+  <div class="region-grid">
+    <div class="rc reveal delay-1"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🏔️</div><div class="rc-name">Utah County / Silicon Slopes</div><div class="rc-type">SaaS · Tech · Venture-backed</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">SaaS startups, venture-backed companies, SOC 2, ISO 27001, Microsoft modernization, endpoint security</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Silicon Slopes events, 47G founder intros, SOC 2 readiness workshops, targeted outbound to Series A–C companies</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Strong SLC network provides warm introductions into the Provo/Lehi corridor</span></div></div></div></div>
+    <div class="rc reveal delay-2"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🏭</div><div class="rc-name">Davis / Weber / Northern Utah</div><div class="rc-type">Manufacturing · Aerospace · Healthcare</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Manufacturing, aerospace, defense-adjacent businesses, healthcare, professional services</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Davis Chamber, Ogden-Weber Chamber, local executive roundtables, customer referrals, field visits</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Existing board positions at both chambers provide immediate local credibility and warm access</span></div></div></div></div>
+    <div class="rc reveal delay-3"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">⛷️</div><div class="rc-name">Park City / Summit County</div><div class="rc-type">Hospitality · PE-backed · Professional Svcs</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Hospitality, luxury services, PE-backed businesses, professional services, healthcare clinics</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Executive breakfasts, referral-led selling, CFO/COO risk conversations, boutique curated events</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">High-value buyer density in a compact geography — relationship-first market that rewards credibility</span></div></div></div></div>
+    <div class="rc reveal delay-4"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">☀️</div><div class="rc-name">St. George / Southern Utah</div><div class="rc-type">Healthcare · Construction · Multi-location</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Healthcare, construction, real estate, professional services, local government, growing multi-location businesses</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Quarterly field days, chamber relationships, lunch-and-learns, regional partner introductions</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Underserved by cybersecurity vendors — low competition, strong community access, high need</span></div></div></div></div>
+    <div class="rc reveal delay-1"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🌲</div><div class="rc-name">Boise / Idaho</div><div class="rc-type">Healthcare · Financial · Manufacturing</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Healthcare, financial services, agriculture and food production, manufacturing, SaaS</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Partner-led market entry, industry events, targeted account mapping, customer reference stories</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Growing market with strong regional appetite for outsourced security; partner ecosystem is the fastest entry point</span></div></div></div></div>
+    <div class="rc reveal delay-2"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🎰</div><div class="rc-name">Nevada / Las Vegas / Reno</div><div class="rc-type">Hospitality · Legal · Logistics</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Hospitality vendors, healthcare, legal, logistics, construction — not gaming itself, but the ecosystem around it</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Channel Partners conference, regional events, executive risk workshops, compliance and business-continuity conversations</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Channel Partners is a natural entry point; hospitality vendors have significant security exposure and high urgency</span></div></div></div></div>
+    <div class="rc reveal delay-3"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🏔️</div><div class="rc-name">Colorado / Denver</div><div class="rc-type">SaaS · Financial · Healthcare</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">SaaS, financial services, healthcare, professional services, energy-adjacent businesses</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Strategic outbound, partner ecosystems, cybersecurity roundtables, cloud and security modernization campaigns</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Mature cybersecurity market with strong enterprise buyers; partner-led entry accelerates credibility</span></div></div></div></div>
+    <div class="rc reveal delay-4"><button class="rc-btn" onclick="toggleCard(this.closest('.rc'))" aria-expanded="false"><div class="rc-flag" aria-hidden="true">🌵</div><div class="rc-name">Arizona / Phoenix</div><div class="rc-type">Healthcare · Financial · Construction</div></button><div class="rc-body"><div class="rc-content"><div class="rc-row"><span class="rc-key">Focus</span><span class="rc-val">Healthcare, financial services, construction, real estate, manufacturing, high-growth SMB and midmarket</span></div><div class="rc-row"><span class="rc-key">Motion</span><span class="rc-val">Targeted outbound, executive events, referral development, Microsoft and security assessment offers</span></div><div class="rc-row"><span class="rc-key">Advantage</span><span class="rc-val">Fast-growing market with strong healthcare and construction density — similar buyer profiles to Utah</span></div></div></div></div>
+  </div>
+  <div class="adapt-box reveal delay-2">
+    <p>"The mistake is treating every market like SLC and every buyer like healthcare. My approach is to keep the <strong>operating system consistent</strong> — ICP definition, buyer mapping, local access, relevant messaging, disciplined follow-up — while adapting the hook to the region and the vertical. The playbook scales. The entry point changes."</p>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- PROSPECTS -->
+<div id="prospects" class="bg-alt">
+<div class="sec">
+  <div class="reveal"><div class="ey">Example Target Account Strategy</div><h2>Representative account archetypes</h2><p class="sec-sub">Anonymized archetypes illustrating how I research, prioritize, and approach accounts across the Utah and Intermountain territory. <span style="color:var(--green)">●</span> High &nbsp;<span style="color:var(--amber)">●</span> Mid priority</p></div>
+  <div class="pr-intro reveal delay-1">These accounts illustrate the research and prioritization approach I bring to a new territory. Deeper account mapping can be developed once target markets and priority verticals are confirmed.</div>
+  <div class="pr-grid">
+    <div class="pr reveal delay-1"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">RB</div><div><div class="pr-name">Multi-Location Restaurant Brand</div><div class="pr-vert">F&amp;B Franchise · Utah HQ · Multi-location</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">PE-backed, multi-location restaurant chain, Utah-headquartered</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CTO + CFO</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">PCI DSS, data privacy, franchise data standards</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">POS security and endpoint consistency across locations</span></div></div></div></div>
+    <div class="pr reveal delay-2"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">HT</div><div><div class="pr-name">Enterprise HR-Tech SaaS</div><div class="pr-vert">HR Tech SaaS · Utah HQ</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Enterprise SaaS, Utah-based, global customer base</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CISO + IT Director</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">SOC 2 Type II, ISO 27001</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">Enterprise security posture and MDR coverage</span></div></div></div></div>
+    <div class="pr reveal delay-3"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">TS</div><div><div class="pr-name">Global Training SaaS Co.</div><div class="pr-vert">Training SaaS · Utah HQ</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Global training SaaS, publicly traded, Utah-based</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CISO + CFO</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">SOC 2, GDPR, data residency requirements</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">Global customer data protection requirements</span></div></div></div></div>
+    <div class="pr reveal delay-4"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">HD</div><div><div class="pr-name">Healthcare Diagnostics Leader</div><div class="pr-vert">Healthcare / Diagnostics · Utah HQ</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Healthcare diagnostics, publicly traded, Utah-based</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CISO + VP IT</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">HIPAA, HITECH, CLIA, CAP</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">Genomic data protection and HIPAA audit readiness</span></div></div></div></div>
+    <div class="pr reveal delay-1"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">NF</div><div><div class="pr-name">National Franchise HQ</div><div class="pr-vert">Franchise / F&amp;B · Utah HQ</div></div><div class="pr-dot d-md"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">National franchise brand, thousands of employees, Utah-based</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CTO + CISO</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">PCI DSS, CCPA, franchise data standards</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">Rapid growth creating security gaps across franchise network</span></div></div></div></div>
+    <div class="pr reveal delay-2"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">CU</div><div><div class="pr-name">Regional Credit Union</div><div class="pr-vert">Financial Services · Utah</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Community credit union, Utah-based, 1,000+ employees</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CISO + VP Technology</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">GLBA, NCUA, PCI DSS</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">Member data protection and regulatory exam preparation</span></div></div></div></div>
+    <div class="pr reveal delay-3"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">BH</div><div><div class="pr-name">Behavioral Health Network</div><div class="pr-vert">Behavioral Health · Utah</div></div><div class="pr-dot d-hi"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Regional behavioral health network, Utah-based</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">IT Director + CFO</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">HIPAA, 42 CFR Part 2</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">PHI protection and behavioral health data sensitivity</span></div></div></div></div>
+    <div class="pr reveal delay-4"><button class="pr-btn" onclick="toggleCard(this.closest('.pr'))" aria-expanded="false"><div class="pr-logo">BF</div><div><div class="pr-name">Fast-Growth Beverage Franchise</div><div class="pr-vert">Franchise / F&amp;B · Utah HQ</div></div><div class="pr-dot d-md"></div></button><div class="pr-body"><div class="pr-detail"><div class="dr"><span class="dk">Profile</span><span class="dv">Fast-growing franchise chain, Utah-based HQ</span></div><div class="dr"><span class="dk">Buyers</span><span class="dv">CEO + COO</span></div><div class="dr"><span class="dk">Compliance</span><span class="dv">PCI DSS, franchise data standards</span></div><div class="dr"><span class="dk">Entry angle</span><span class="dv">National expansion creating security gaps at franchise level</span></div></div></div></div>
+  </div>
+</div>
+</div>
+
+
+<!-- 30/60/90 -->
+<div id="plan">
+<div class="sec">
+  <div class="reveal"><div class="ey">Execution Plan</div><h2>Day one through ninety</h2><p class="sec-sub">How I ramp, how I contribute, and what I commit to delivering — starting on day one.</p></div>
+  <div class="plan-grid">
+    <div class="pl reveal delay-1"><div class="pl-head"><div class="pl-period p30c">First 30 Days</div><div class="pl-focus">Learn · Listen · Map</div></div><div class="pl-items"><div class="pli">Meet 1:1 with every AM — understand strengths, gaps, books, and what blocks them today</div><div class="pli">Master the product, packaging, and competitive positioning end-to-end</div><div class="pli">Audit the renewal calendar — every renewal in the next two quarters mapped and owned</div><div class="pli">Learn the NRR/GRR dashboards, forecast process, and Salesforce hygiene standards</div><div class="pli">Identify the top churn-risk accounts and current expansion motions in flight</div><div class="pli">Shadow partner/customer calls across the team — listen before changing anything</div><div class="pli">Understand how AM, Partner, Marketing, and RevOps teams hand off today</div></div></div>
+    <div class="pl reveal delay-2"><div class="pl-head"><div class="pl-period p60c">Days 31–60</div><div class="pl-focus">Cadence · Coach · Inspect</div></div><div class="pl-items"><div class="pli">Operating cadence live: weekly renewal reviews, pipeline inspection, and deal strategy with every AM</div><div class="pli">Call-review and coaching rhythm established — every AM gets tape-based coaching monthly</div><div class="pli">Renewal inspection standardized: risk flags, save plays, and escalation paths documented</div><div class="pli">First expansion playbooks drafted from what top performers already do</div><div class="pli">Partner segmentation reviewed — engagement model matched to partner size and potential</div><div class="pli">Forecast categories tightened; team forecasting to one standard, inspected weekly</div><div class="pli">Feedback loop open to product and marketing on expansion blockers and partner asks</div></div></div>
+    <div class="pl reveal delay-3"><div class="pl-head"><div class="pl-period p90c">Days 61–90</div><div class="pl-focus">Forecast · Expand · Systemize</div></div><div class="pl-items"><div class="pli">Forecast reliability measurably improved — variance tracked, misses post-mortemed without blame</div><div class="pli">AM scorecards live: renewal rate, expansion dollars, activity quality, and forecast accuracy per AM</div><div class="pli">Expansion motions prioritized and sequenced across the installed base by segment</div><div class="pli">Churn-risk escalation path proven on real saves — documented and repeatable</div><div class="pli">Hiring and ramp plan defined for the next AM seat, with onboarding materials built</div><div class="pli">Retention and expansion plan presented to revenue leadership with targets and owners</div><div class="pli">Clear path established to NRR targets based on renewal calendar, expansion pipeline, and team capacity</div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- WHY ME -->
+<div id="why" class="bg-alt">
+<div class="sec">
+  <div class="reveal"><div class="ey">The Case for Chris</div><h2>Why me</h2><p class="sec-sub">Not a resume walk. A direct argument for why I'm the right person for this territory.</p></div>
+  <div class="why-grid">
+    <div class="wc reveal delay-1"><div class="wc-icon" aria-hidden="true">📈</div><div class="wc-title">I've already built what others are asked to build</div><div class="wc-text">I helped grow recurring revenue from ~$425K to ~$600K at Wasatch IT, then built and operationalized the Microsoft 365 NCE renewal motion at Cyber Advisors from scratch after an informal handoff. I took ownership of an undefined function, built the process, and operationalized it.</div></div>
+    <div class="wc reveal delay-2"><div class="wc-icon" aria-hidden="true">🗺️</div><div class="wc-title">SLC base — regional growth playbook</div><div class="wc-text">My SLC network, board positions, and community relationships give me a foundation most reps spend years earning cold. That foundation is the anchor for expanding into Utah County, Northern Utah, and the broader Intermountain West.</div><div class="badges"><span class="bdg">47G</span><span class="bdg">ChamberWest</span><span class="bdg">Davis Chamber</span><span class="bdg">Ogden-Weber Chamber</span></div></div>
+    <div class="wc reveal delay-3"><div class="wc-icon" aria-hidden="true">🔐</div><div class="wc-title">Technical credibility that translates across verticals</div><div class="wc-text">I speak fluently with CISOs, IT Directors, and CFOs — and translate between them. My certifications and MSP background let me have credible conversations in healthcare, manufacturing, SaaS, legal, and financial services without needing a vertical specialist alongside me.</div><div class="badges"><span class="bdg">Security+</span><span class="bdg">ITIL v4</span><span class="bdg">Azure Fundamentals</span><span class="bdg">Azure AI Fundamentals</span></div></div>
+    <div class="wc reveal delay-4"><div class="wc-icon" aria-hidden="true">🚀</div><div class="wc-title">Non-traditional path — genuine advantage</div><div class="wc-text">I earned IT certifications at night while working full time, then entered tech sales the week I graduated. That path gave me practical work ethic, technical empathy, and customer perspective that strengthen how I sell. I have had to earn credibility at every step, and that has become one of my advantages.</div></div>
+  </div>
+  <div style="margin-top:2.75rem" class="reveal delay-2">
+    <div class="ey">Industry Events I Track</div>
+    <div class="expo-grid">
+      <div class="expc"><div><div class="exp-name">Silicon Slopes Summit</div><div class="exp-date">Annual · SLC / Provo</div></div><a href="https://www.siliconslopes.com" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+      <div class="expc"><div><div class="exp-name">RSA Conference</div><div class="exp-date">Annual · San Francisco</div></div><a href="https://www.rsaconference.com" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+      <div class="expc"><div><div class="exp-name">HIMSS Annual</div><div class="exp-date">Healthcare IT · National</div></div><a href="https://www.himss.org" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+      <div class="expc"><div><div class="exp-name">Channel Partners</div><div class="exp-date">MSP &amp; Channel · Las Vegas</div></div><a href="https://www.channelpartnerconference.com" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+      <div class="expc"><div><div class="exp-name">ChamberWest Events</div><div class="exp-date">Ongoing · West Valley City</div></div><a href="https://www.chamberwest.com" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+      <div class="expc"><div><div class="exp-name">Davis Chamber</div><div class="exp-date">Ongoing · Davis County</div></div><a href="https://www.davischamberofcommerce.com" target="_blank" rel="noopener noreferrer" class="exp-link">Visit ↗</a></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+const touches=[
+  {day:"Day 1",label:"Email 1",type:"email",badge:"cb-email",goal:"Open the door with a relevant business risk insight — not a product pitch.",subject:"[First Name] — quick question about your security exposure",body:`Hi [First Name],
+
+I work with IT and business leaders across [region] helping them identify and close security gaps before an audit, an incident, or an insurance renewal forces the conversation.
+
+Most teams I talk with have the same challenge: existing tools look fine on paper but leave real gaps in endpoint visibility, access controls, or incident response readiness.
+
+I'm not asking for a sales call. I'd be happy to do a 20-minute no-cost review and share what I find — whether we work together or not.
+
+Worth a quick conversation?
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 3",label:"LinkedIn",type:"linkedin",badge:"cb-li",goal:"Warm the name — connect on a human level before the next email.",subject:"LinkedIn Connection Note",body:`Hi [First Name] — I sent you a note earlier this week about security posture for [industry] organizations in [region].
+
+I work in this space and try to stay connected to IT and business leaders across the market — would love to connect here as well.
+
+No pitch, just a genuine connection.
+
+— Chris`},
+  {day:"Day 5",label:"Email 2",type:"email",badge:"cb-email",goal:"Add a specific, relevant data point. Show you've done your homework on their industry.",subject:"A pattern I keep seeing in [industry] organizations",body:`Hi [First Name],
+
+Following up on my note from earlier this week.
+
+Organizations in [industry] consistently show the same gaps when I review their environments: [vertical-specific angle — e.g., "unpatched endpoints at satellite locations" for healthcare, "email controls that don't match cyber insurance requirements" for legal, "vendor access that isn't monitored or time-limited" for manufacturing].
+
+These are fixable before an auditor or a threat actor finds them first.
+
+If you'd be open to a 20-minute conversation, I can walk you through what I'd specifically look for in your environment.
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 8",label:"Call 1",type:"call",badge:"cb-call",goal:"First live touch — leave a voicemail if no answer. Keep it under 30 seconds.",subject:"Voicemail Script — Call 1",body:`Hi [First Name], this is Chris Mosher calling — I've sent you a couple of notes this week about security exposure for [industry] organizations in [region].
+
+I'll keep this short: I'd love 20 minutes to walk through something specific to your environment that most teams don't see until it becomes a problem.
+
+I'll send one more email today with my calendar link — feel free to grab time directly.
+
+Thanks — talk soon.`},
+  {day:"Day 10",label:"Email 3",type:"email",badge:"cb-email",goal:"Provide value with no strings attached. Position as a resource, not a vendor.",subject:"Free resource: security readiness checklist for [industry]",body:`Hi [First Name],
+
+I put together a security readiness checklist tailored to [industry] that I use when reviewing environments with IT and operations teams.
+
+It's not a sales tool — it's the actual list I'd work through if I were sitting with your team for an hour.
+
+Happy to send it over regardless of whether we ever work together.
+
+Want me to share it?
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 14",label:"Email 4",type:"email",badge:"cb-email",goal:"Pattern interrupt — reframe with a direct, human question.",subject:"Closing the loop, [First Name]",body:`Hi [First Name],
+
+I've reached out a few times and haven't heard back — which usually means one of three things:
+
+1. The timing isn't right (fair — I'll check back next quarter)
+2. You've already got this covered (I'd genuinely love to hear how)
+3. My emails have been getting buried (happens to everyone)
+
+If any of those fit, just reply with a number and I'll act accordingly.
+
+If not, I have 20 minutes open Thursday at 10 AM or Friday at 2 PM.
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 18",label:"Call 2",type:"call",badge:"cb-call",goal:"Second call attempt — new angle, reference the email series.",subject:"Voicemail Script — Call 2",body:`Hi [First Name], Chris Mosher again.
+
+I know I've sent a few notes — I'll step back after this call if the timing isn't right.
+
+I've been working with [industry] organizations across [region] recently and keep finding the same patterns. If there's a chance that's relevant to what you're managing, I think 20 minutes would be worth it.
+
+My number is 801-821-9290. Thanks for your time.`},
+  {day:"Day 22",label:"Email 5",type:"email",badge:"cb-email",goal:"Peer social proof — make it feel like a community conversation.",subject:"What [industry] leaders are talking about right now",body:`Hi [First Name],
+
+I've had conversations with a number of IT and business leaders across [region] recently. A few themes come up consistently in [industry]:
+
+1. [Vertical-specific pressure 1 — e.g., "Cyber insurance renewals requiring security controls that weren't needed two years ago"]
+2. [Vertical-specific pressure 2 — e.g., "Alert fatigue — too many tools, not enough signal"]
+3. [Vertical-specific pressure 3 — e.g., "Compliance gaps that look fine internally but surface immediately under audit"]
+
+I share this not as a pitch, but because these conversations consistently surface things that are straightforward to address once you know where to look.
+
+If any of those resonate, I'd value 20 minutes.
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 27",label:"Email 6",type:"email",badge:"cb-email",goal:"Hyper-personalized — show specific observable research on their organization.",subject:"One thing I noticed about [Company]",body:`Hi [First Name],
+
+I reviewed a few public signals around [Company] — nothing invasive, just the kind of information an external stakeholder could observe from the outside.
+
+I noticed one public-facing signal that may be worth reviewing. I'd rather not assume anything from the outside, but it could be a useful starting point for a 20-minute call.
+
+Happy to walk you through what I found — no charge, no commitment.
+
+Is there a good time this week?
+
+Chris Mosher | 801-821-9290`},
+  {day:"Day 30",label:"Final",type:"email",badge:"cb-email",goal:"The graceful close — leave the door open. Many replies come after this one.",subject:"Last note from me, [First Name]",body:`Hi [First Name],
+
+This is my last outreach for now — I don't want to become background noise.
+
+If the timing is ever right, I'd welcome the conversation. I work with [industry] organizations in [region] specifically, I understand the security landscape you're navigating, and I think I could show you something useful in 20 minutes.
+
+My contact stays the same:
+mosher.christopher@gmail.com | 801-821-9290
+
+Wishing you a strong rest of the quarter.
+
+Chris Mosher
+
+P.S. — If you know someone on your team or in your network who owns this kind of decision, I'd be grateful for a 30-second introduction.`}
+];
+
+function buildCampaign(){
+  const track=document.getElementById('ct-track');
+  const panels=document.getElementById('ct-panels');
+  touches.forEach((t,i)=>{
+    const wrap=document.createElement('div');
+    wrap.style.cssText='display:flex;align-items:flex-start;flex-shrink:0';
+    const step=document.createElement('div');
+    step.className='ct-step'+(i===0?' active':'');
+    step.setAttribute('role','tab');
+    step.setAttribute('aria-selected',i===0?'true':'false');
+    const btn=document.createElement('button');
+    btn.className='ct-btn';
+    btn.setAttribute('aria-label',`${t.day}: ${t.label}`);
+    btn.innerHTML=`<div class="ct-dot">${i+1}</div><div class="ct-lbl">${t.day}<br>${t.label}</div>`;
+    btn.onclick=()=>showTouch(i);
+    step.appendChild(btn);
+    wrap.appendChild(step);
+    if(i<touches.length-1){const c=document.createElement('div');c.className='ct-connector';wrap.appendChild(c);}
+    track.appendChild(wrap);
+    const panel=document.createElement('div');
+    panel.className='ct-panel'+(i===0?' show':'');
+    panel.id='ctp-'+i;
+    panel.setAttribute('role','tabpanel');
+    panel.innerHTML=`<div class="ct-card"><div class="ct-meta"><span class="ct-badge ${t.badge}">${t.type.toUpperCase()}</span><span class="ct-day">${t.day} · Touch ${i+1} of 10</span></div><div class="ct-goal">🎯 <strong>Goal:</strong> ${t.goal}</div><div class="ct-subject">${t.subject}</div><div class="ct-body">${t.body}</div></div>`;
+    panels.appendChild(panel);
+  });
+}
+
+function showTouch(i){
+  document.querySelectorAll('.ct-step').forEach((s,idx)=>{s.classList.toggle('active',idx===i);s.setAttribute('aria-selected',idx===i?'true':'false');});
+  document.querySelectorAll('.ct-panel').forEach(p=>p.classList.remove('show'));
+  document.getElementById('ctp-'+i).classList.add('show');
+}
+
+function showPipe(i){
+  document.querySelectorAll('.pipe-step').forEach((s,idx)=>{s.classList.toggle('active',idx===i);s.setAttribute('aria-selected',idx===i?'true':'false');});
+  document.querySelectorAll('.pipe-detail').forEach(d=>d.classList.remove('show'));
+  document.querySelectorAll('.pipe-detail')[i].classList.add('show');
+}
+
+function toggleCard(el){
+  const expanded=el.classList.toggle('open');
+  const btn=el.querySelector('[aria-expanded]');
+  if(btn)btn.setAttribute('aria-expanded',expanded?'true':'false');
+}
+
+const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}});},{threshold:0.08});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+
+const secs=['hero','pipeline','personas','events','campaign','verticals','regional','prospects','plan','why'];
+const navLinks=document.querySelectorAll('.nl');
+window.addEventListener('scroll',()=>{
+  let cur='hero';
+  secs.forEach(id=>{const el=document.getElementById(id);if(el&&window.scrollY>=el.offsetTop-120)cur=id;});
+  navLinks.forEach(l=>{l.classList.toggle('active',l.getAttribute('href')==='#'+cur);});
+},{passive:true});
+
+buildCampaign();
+</script>
+
+<footer style="background:var(--bg2);border-top:1px solid var(--border);padding:2rem 2.5rem;text-align:center">
+  <p style="font-family:'Space Grotesk',sans-serif;font-size:0.82rem;font-weight:600;color:var(--text);margin-bottom:0.5rem">Chris Mosher · Sales Leader · Salt Lake City / Intermountain West</p>
+  <div style="display:flex;justify-content:center;gap:1.25rem;margin-bottom:0.75rem">
+    <a href="mailto:mosher.christopher@gmail.com" style="font-size:0.75rem;color:var(--accent);text-decoration:none;" rel="noopener noreferrer">mosher.christopher@gmail.com</a>
+    <a href="https://www.linkedin.com/in/chrismosher-it/" target="_blank" rel="noopener noreferrer" style="font-size:0.75rem;color:var(--accent);text-decoration:none;">LinkedIn</a>
+  </div>
+  <p style="font-size:0.68rem;color:var(--text3)">Last updated 2026</p>
+</footer>
+</body>
+</html>
